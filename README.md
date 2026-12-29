@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://sriramgubbala.github.io"><img src="https://img.shields.io/badge/Interactive%20Portfolio-sriramgubbala.github.io-5B162C?style=for-the-badge" alt="Interactive Portfolio"></a>
-  <a href="mailto:sriramgubbala@mycvcareer.com"><img src="https://img.shields.io/badge/Email-sriramgubbala%40mycvcareer.com-7C2E47?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/sriramgubbala"><img src="https://img.shields.io/badge/GitHub-%40sriramgubbala-9A5B6B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://sriramgubbala.github.io"><img src="https://img.shields.io/badge/Interactive%20Portfolio-sriramgubbala.github.io-627c6b?style=for-the-badge" alt="Interactive Portfolio"></a>
+  <a href="mailto:sriramgubbala@mycvcareer.com"><img src="https://img.shields.io/badge/Email-sriramgubbala%40mycvcareer.com-788e7f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/sriramgubbala"><img src="https://img.shields.io/badge/GitHub-%40sriramgubbala-8c7b65?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 ### About Me
@@ -24,22 +24,22 @@ I enjoy designing models where every number ties out cleanly: three-statement st
 
 **Finance & Planning**
 <p>
-  <img src="https://img.shields.io/badge/Three--Statement%20Modeling-5B162C?style=flat-square" alt="Three-Statement Modeling">
-  <img src="https://img.shields.io/badge/Long--Range%20Planning%20(LRP)-6E1E38?style=flat-square" alt="LRP">
-  <img src="https://img.shields.io/badge/AOP%20Consolidation-7C2E47?style=flat-square" alt="AOP Consolidation">
-  <img src="https://img.shields.io/badge/PVM%20Variance%20Bridges-8D3F57?style=flat-square" alt="PVM Variance Bridges">
-  <img src="https://img.shields.io/badge/SaaS%20%26%20Cohort%20Unit%20Economics-9A5B6B?style=flat-square" alt="Unit Economics">
-  <img src="https://img.shields.io/badge/GL%20Close%20%26%20Accrual%20Controls-AD7180?style=flat-square" alt="GL Controls">
+  <img src="https://img.shields.io/badge/Three--Statement%20Modeling-627c6b?style=flat-square" alt="Three-Statement Modeling">
+  <img src="https://img.shields.io/badge/Long--Range%20Planning%20(LRP)-6f8777?style=flat-square" alt="LRP">
+  <img src="https://img.shields.io/badge/AOP%20Consolidation-7c9283?style=flat-square" alt="AOP Consolidation">
+  <img src="https://img.shields.io/badge/PVM%20Variance%20Bridges-8c7b65?style=flat-square" alt="PVM Variance Bridges">
+  <img src="https://img.shields.io/badge/SaaS%20%26%20Cohort%20Unit%20Economics-a4927a?style=flat-square" alt="Unit Economics">
+  <img src="https://img.shields.io/badge/GL%20Close%20%26%20Accrual%20Controls-c0b097?style=flat-square" alt="GL Controls">
 </p>
 
 **Data, BI & Engineering**
 <p>
-  <img src="https://img.shields.io/badge/Python-5B162C?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/SQL%20%26%20SQLite-6E1E38?style=flat-square&logo=sqlite&logoColor=white" alt="SQL">
-  <img src="https://img.shields.io/badge/Power%20BI%20%26%20DAX-7C2E47?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI">
-  <img src="https://img.shields.io/badge/Alteryx%20Lineage-8D3F57?style=flat-square" alt="Alteryx">
-  <img src="https://img.shields.io/badge/Excel%20Financial%20Modeling-9A5B6B?style=flat-square" alt="Excel">
-  <img src="https://img.shields.io/badge/GitHub%20Actions%20CI-AD7180?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Python-627c6b?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/SQL%20%26%20SQLite-6f8777?style=flat-square&logo=sqlite&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/Power%20BI%20%26%20DAX-7c9283?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI">
+  <img src="https://img.shields.io/badge/Alteryx%20Lineage-8c7b65?style=flat-square" alt="Alteryx">
+  <img src="https://img.shields.io/badge/Excel%20Financial%20Modeling-a4927a?style=flat-square" alt="Excel">
+  <img src="https://img.shields.io/badge/GitHub%20Actions%20CI-c0b097?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
 </p>
 
 ---
@@ -58,6 +58,6 @@ Explore all live financial models, interactive web explorers, and visual breakdo
 
 <p align="center">
   <a href="https://sriramgubbala.github.io">
-    <img src="https://img.shields.io/badge/Open%20Interactive%20Portfolio%20Hub-%E2%86%92-5B162C?style=for-the-badge" alt="Open Interactive Portfolio Hub">
+    <img src="https://img.shields.io/badge/Open%20Interactive%20Portfolio%20Hub-%E2%86%92-627c6b?style=for-the-badge" alt="Open Interactive Portfolio Hub">
   </a>
 </p>

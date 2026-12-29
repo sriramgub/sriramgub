@@ -1,40 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 260" width="1120" height="260">
-  <rect width="1120" height="260" rx="18" fill="#FAF2F2"/>
+  <rect width="1120" height="260" rx="18" fill="#EDEBE5"/>
   <g font-family="sans-serif">
-    <rect x="24" y="24" width="252" height="212" rx="14" fill="#FFFFFF" stroke="#D8B6BE" stroke-width="1.5"/>
-    <rect x="24" y="24" width="252" height="44" rx="14" fill="#5B162C"/>
-    <text x="44" y="51" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#FDF6F6">FP&amp;A &amp; Strategy</text>
-    <text x="44" y="96" font-size="13" fill="#3B1A24">• 3-Statement LRP Modeling</text>
-    <text x="44" y="122" font-size="13" fill="#3B1A24">• AOP Consolidation &amp; Rollups</text>
-    <text x="44" y="148" font-size="13" fill="#3B1A24">• PVM Variance Bridges</text>
-    <text x="44" y="174" font-size="13" fill="#3B1A24">• Forecast Bias Diagnostics</text>
-    <text x="44" y="200" font-size="13" fill="#3B1A24">• Headcount &amp; CapEx Planning</text>
+    <rect x="24" y="24" width="252" height="212" rx="14" fill="#F8F6F2" stroke="#C9D0C6" stroke-width="1.5"/>
+    <rect x="24" y="24" width="252" height="44" rx="14" fill="#627C6B"/>
+    <text x="44" y="51" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#EDEBE5">FP&amp;A &amp; Strategy</text>
+    <text x="44" y="96" font-size="13" fill="#2F3D34">• 3-Statement LRP Modeling</text>
+    <text x="44" y="122" font-size="13" fill="#2F3D34">• AOP Consolidation &amp; Rollups</text>
+    <text x="44" y="148" font-size="13" fill="#2F3D34">• PVM Variance Bridges</text>
+    <text x="44" y="174" font-size="13" fill="#2F3D34">• Forecast Bias Diagnostics</text>
+    <text x="44" y="200" font-size="13" fill="#2F3D34">• Headcount &amp; CapEx Planning</text>
 
-    <rect x="296" y="24" width="252" height="212" rx="14" fill="#FFFFFF" stroke="#D8B6BE" stroke-width="1.5"/>
-    <rect x="296" y="24" width="252" height="44" rx="14" fill="#7C2E47"/>
-    <text x="316" y="51" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#FDF6F6">BI, SQL &amp; Lineage</text>
-    <text x="316" y="96" font-size="13" fill="#3B1A24">• SQLite &amp; Warehouse Views</text>
-    <text x="316" y="122" font-size="13" fill="#3B1A24">• Power BI &amp; DAX Parity</text>
-    <text x="316" y="148" font-size="13" fill="#3B1A24">• Alteryx Workflow Diffing</text>
-    <text x="316" y="174" font-size="13" fill="#3B1A24">• Executive KPI Governance</text>
-    <text x="316" y="200" font-size="13" fill="#3B1A24">• Automated Claim Auditing</text>
+    <rect x="296" y="24" width="252" height="212" rx="14" fill="#F8F6F2" stroke="#C9D0C6" stroke-width="1.5"/>
+    <rect x="296" y="24" width="252" height="44" rx="14" fill="#788E7F"/>
+    <text x="316" y="51" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#EDEBE5">BI, SQL &amp; Lineage</text>
+    <text x="316" y="96" font-size="13" fill="#2F3D34">• SQLite &amp; Warehouse Views</text>
+    <text x="316" y="122" font-size="13" fill="#2F3D34">• Power BI &amp; DAX Parity</text>
+    <text x="316" y="148" font-size="13" fill="#2F3D34">• Alteryx Workflow Diffing</text>
+    <text x="316" y="174" font-size="13" fill="#2F3D34">• Executive KPI Governance</text>
+    <text x="316" y="200" font-size="13" fill="#2F3D34">• Automated Claim Auditing</text>
 
-    <rect x="568" y="24" width="252" height="212" rx="14" fill="#FFFFFF" stroke="#D8B6BE" stroke-width="1.5"/>
-    <rect x="568" y="24" width="252" height="44" rx="14" fill="#9A5B6B"/>
-    <text x="588" y="51" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#FDF6F6">Close &amp; Controls</text>
-    <text x="588" y="96" font-size="13" fill="#3B1A24">• GL Accrual Cutoff Audits</text>
-    <text x="588" y="122" font-size="13" fill="#3B1A24">• Step-Down Cost Allocation</text>
-    <text x="588" y="148" font-size="13" fill="#3B1A24">• Fixed-Asset D&amp;A Schedules</text>
-    <text x="588" y="174" font-size="13" fill="#3B1A24">• Subledger Reconciliation</text>
-    <text x="588" y="200" font-size="13" fill="#3B1A24">• Debt Covenant Stress Gates</text>
+    <rect x="568" y="24" width="252" height="212" rx="14" fill="#F8F6F2" stroke="#D5C8B5" stroke-width="1.5"/>
+    <rect x="568" y="24" width="252" height="44" rx="14" fill="#8C7B65"/>
+    <text x="588" y="51" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#EDEBE5">Close &amp; Controls</text>
+    <text x="588" y="96" font-size="13" fill="#3D362B">• GL Accrual Cutoff Audits</text>
+    <text x="588" y="122" font-size="13" fill="#3D362B">• Step-Down Cost Allocation</text>
+    <text x="588" y="148" font-size="13" fill="#3D362B">• Fixed-Asset D&amp;A Schedules</text>
+    <text x="588" y="174" font-size="13" fill="#3D362B">• Subledger Reconciliation</text>
+    <text x="588" y="200" font-size="13" fill="#3D362B">• Debt Covenant Stress Gates</text>
 
-    <rect x="840" y="24" width="256" height="212" rx="14" fill="#FFFFFF" stroke="#D8B6BE" stroke-width="1.5"/>
-    <rect x="840" y="24" width="256" height="44" rx="14" fill="#B88490"/>
-    <text x="860" y="51" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#FDF6F6">Python &amp; Systems</text>
-    <text x="860" y="96" font-size="13" fill="#3B1A24">• Python 3.11+ Financial Engines</text>
-    <text x="860" y="122" font-size="13" fill="#3B1A24">• Deterministic CLI Workflows</text>
-    <text x="860" y="148" font-size="13" fill="#3B1A24">• GitHub Actions CI Pipelines</text>
-    <text x="860" y="174" font-size="13" fill="#3B1A24">• Reproducible Stress Testing</text>
-    <text x="860" y="200" font-size="13" fill="#3B1A24">• Interactive Web Explorers</text>
+    <rect x="840" y="24" width="256" height="212" rx="14" fill="#F8F6F2" stroke="#D5C8B5" stroke-width="1.5"/>
+    <rect x="840" y="24" width="256" height="44" rx="14" fill="#DECEB5"/>
+    <text x="860" y="51" font-family="Georgia, serif" font-size="17" font-weight="700" fill="#2F3D34">Python &amp; Systems</text>
+    <text x="860" y="96" font-size="13" fill="#2F3D34">• Python 3.11+ Financial Engines</text>
+    <text x="860" y="122" font-size="13" fill="#2F3D34">• Deterministic CLI Workflows</text>
+    <text x="860" y="148" font-size="13" fill="#2F3D34">• GitHub Actions CI Pipelines</text>
+    <text x="860" y="174" font-size="13" fill="#2F3D34">• Reproducible Stress Testing</text>
+    <text x="860" y="200" font-size="13" fill="#2F3D34">• Interactive Web Explorers</text>
   </g>
 </svg>
