@@ -1,16 +1,24 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Sriram Gubbala Profile Banner" width="100%">
+  <img src="assets/profile-hero-banner.png" alt="Sriram Gubbala Financial Systems Banner" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://sriramgubbala.github.io"><img src="https://img.shields.io/badge/Interactive%20Portfolio-sriramgubbala.github.io-627c6b?style=for-the-badge" alt="Interactive Portfolio"></a>
-  <a href="mailto:sriramgubbala@mycvcareer.com"><img src="https://img.shields.io/badge/Email-sriramgubbala%40mycvcareer.com-788e7f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/sriramgubbala"><img src="https://img.shields.io/badge/GitHub-%40sriramgubbala-8c7b65?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <img src="https://img.shields.io/badge/Financial%20Analyst-Visa-627c6b?style=flat-square&labelColor=2f3d34" alt="Financial Analyst Visa">
+  <img src="https://img.shields.io/badge/Focus-FP%26A%20%26%20Financial%20Systems-788e7f?style=flat-square&labelColor=2f3d34" alt="Focus">
+  <img src="https://img.shields.io/badge/Mindset-Model%20%C2%B7%20Audit%20%C2%B7%20Automate-8c7b65?style=flat-square&labelColor=2f3d34" alt="Mindset">
 </p>
+
+<p align="center">
+  <a href="https://sriramgubbala.github.io"><img src="https://img.shields.io/badge/Portfolio-Live%20Hub-627c6b?style=flat-square&labelColor=2f3d34" alt="Portfolio"></a>
+  <a href="https://github.com/sriramgubbala?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-788e7f?style=flat-square&logo=github&logoColor=white&labelColor=2f3d34" alt="GitHub"></a>
+  <a href="mailto:sriramgubbala@mycvcareer.com"><img src="https://img.shields.io/badge/Email-Contact-8c7b65?style=flat-square&logo=gmail&logoColor=white&labelColor=2f3d34" alt="Email"></a>
+</p>
+
+---
 
 ### About Me
 
-I am a Financial Analyst at **Visa** focused on turning manual finance workflows into clear, auditable, and repeatable decision systems. Previously at **Standard Chartered Bank**, and trained in **Information Systems at California State University, Fullerton**, I work at the intersection of corporate finance, SQL/BI engineering, and Python automation.
+I am **Sriram Gubbala**, a Financial Analyst at **Visa** focused on turning manual finance workflows into clear, auditable, and repeatable decision systems. Previously at **Standard Chartered Bank**, and trained in **Information Systems at California State University, Fullerton**, I work at the intersection of corporate finance, SQL/BI engineering, and Python automation.
 
 I enjoy designing models where every number ties out cleanly: three-statement stress engines, payment unit-cost bridges, executive KPI parity checks, and close-reconciliation gates that surface financial risk before leadership meetings.
 
@@ -53,8 +61,6 @@ I enjoy designing models where every number ties out cleanly: three-statement st
 ---
 
 ### Interactive Portfolio
-
-Explore all live financial models, interactive web explorers, and visual breakdowns in one place:
 
 <p align="center">
   <a href="https://sriramgubbala.github.io">
