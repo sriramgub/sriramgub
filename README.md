@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sriramgub.github.io"><img src="https://img.shields.io/badge/Portfolio-Live%20Hub-627c6b?style=flat-square&labelColor=2f3d34" alt="Portfolio"></a>
+  <a href="https://sriramgub.github.io/sriramgubbala.github.io/"><img src="https://img.shields.io/badge/Portfolio-Live%20Hub-627c6b?style=flat-square&labelColor=2f3d34" alt="Portfolio"></a>
   <a href="https://github.com/sriramgub?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-788e7f?style=flat-square&logo=github&logoColor=white&labelColor=2f3d34" alt="GitHub"></a>
   <a href="mailto:sriramgubbala@mycvcareer.com"><img src="https://img.shields.io/badge/Email-Contact-8c7b65?style=flat-square&logo=gmail&logoColor=white&labelColor=2f3d34" alt="Email"></a>
 </p>
@@ -29,6 +29,8 @@ I enjoy designing models where every number ties out cleanly: three-statement st
 <p align="center">
   <img src="assets/skills-architecture.svg" alt="Sriram Gubbala Skill Blocks" width="100%">
 </p>
+
+<div align="center">
 
 **Finance & Planning**
 <p>
@@ -50,6 +52,8 @@ I enjoy designing models where every number ties out cleanly: three-statement st
   <img src="https://img.shields.io/badge/GitHub%20Actions%20CI-c0b097?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
 </p>
 
+</div>
+
 ---
 
 ### Career Journey
@@ -63,7 +67,7 @@ I enjoy designing models where every number ties out cleanly: three-statement st
 ### Interactive Portfolio
 
 <p align="center">
-  <a href="https://sriramgub.github.io">
+  <a href="https://sriramgub.github.io/sriramgubbala.github.io/">
     <img src="https://img.shields.io/badge/Open%20Interactive%20Portfolio%20Hub-%E2%86%92-627c6b?style=for-the-badge" alt="Open Interactive Portfolio Hub">
   </a>
 </p>
